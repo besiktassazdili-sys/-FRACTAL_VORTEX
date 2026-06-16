@@ -1,6 +1,6 @@
 # ​FRACTAL_VORTEX
 
-is probably my best firus for now ✌️
+is probably my best virus for now ✌️
 
 # https://streamable.com/xclzhp
 
